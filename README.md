@@ -18,5 +18,4 @@ Digital receipt tracking app. This is one of my first react applications that I 
 </div>
 
 ### More
-  There are some more screens that help display useful info to the user. 
-
+  There are some more screens that help display useful info to the user.
